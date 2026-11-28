@@ -1,0 +1,2 @@
+Robotyn ady: Robot Origin (Matlary: Robot_Black_Matt_0, Robot_Blue_Light_0, Robot_White_Glossy_0) 
+Opsy: Blender bilen tayyarlanan glTF 2.0 3D robot modeli; yashyl AI garnuly, sary yylgyrysly, ak parlak elli we gok yagtylykly tolkunly animasiyalary bar. 
